@@ -1,0 +1,37 @@
+{
+  "name": "localdash",
+  "version": "1.0.0",
+  "description": "The single-pane-of-glass TUI for local infrastructure.",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "localdash": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx source/cli.tsx",
+    "start": "node dist/cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ink",
+    "react",
+    "cli",
+    "dashboard",
+    "tui"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ink": "^5.2.1",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "ts-node": "^10.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.0.0"
+  }
+}
