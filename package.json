@@ -24,6 +24,8 @@
   "license": "ISC",
   "dependencies": {
     "ink": "^5.2.1",
+    "is-port-reachable": "^4.0.0",
+    "ps-list": "^9.0.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0"
   },
