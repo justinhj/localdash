@@ -1,9 +1,14 @@
 {
   "services": [
-    { "id": "pg-main", "type": "postgres", "url": "postgres://localhost:5432" },
-    { "id": "local-aws", "type": "localstack", "endpoint": "http://localhost:4566" },
-    { "id": "cache", "type": "redis", "port": 6379 },
-    { "id": "analytics", "type": "duckdb", "path": "./dev.db" },
-    { "id": "api-srv", "type": "process", "bin": "node", "port": 8080 }
+    { "id": "python backend", "type": "custom", "bin": "python", "port": 8000,
+       "widgets" : [
+         { "type": "port_monitor" }
+       ]
+    },
+    { "id": "node frontend", "type": "custom", "bin": "python", "port": 3000,
+       "widgets" : [
+         { "type": "port_monitor" }
+       ]
+    }
   ]
 }
